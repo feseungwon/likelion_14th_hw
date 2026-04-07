@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="page-container">
+        <img src="{% static 'images/고먐미2.PNG' %}" alt="아기사자" width="200px">
+        <p class="tag">LikeLion_14th_session</p>
+        <h1 class="title">2주차 세션 정리</h1>
+        <h6 class="welcome">ctrl + s 잊지 않기!</h6>
+
+        <div class="section">
+            <div class="section-title">🦁 머쩅이 사자의 요약노트 🦁</div>
+            <ul>
+                <li>templates : html파일을 모아서 관리함
+                </li>
+                <li> views.py : 말 그대로 작성한 html을 보여주는 역할</li>
+                <li> urls.py : views에서 url을 가져오기..?</li>
+                <li>href : 하이퍼링크 개념인듯</li>
+                <li>view 데이터를 html과 연동이 가능하기 때문에 한 번 작성해놓으면 반복될 때 쓰면 편할듯
+                    반복문과 조건문은 코딩과 비슷한데 사용 방식만 외워서 사용해야겠음</li>
+                    <li>필터는 그렇게 중요하지 않으니 필요할 때 2주차로 돌아올 생각!</li>
+                    <li>상속은 겹치는거는 기본 베이스로 사용하다가 겹치지 않는 것들만 집어넣어주면 돼서 틀 잡기 좋을듯</li>
+                    <li>block으로 감싸기! 넣고싶은건 extends로 넣어주기
+                    항상 설치된 app에서만 작동하기 때문에 템플릿 사용할거란 명령 넣어주기 </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">🦁 VS Code 단축키 🦁</div>
+            <ul>
+                {% for shortcut in shortcuts %}
+                <li>{{ shortcut }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+    {% endblock %}
+
+    
